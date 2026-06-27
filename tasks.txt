@@ -1,0 +1,31 @@
+
+1) Your application is failing to write logs because the disk is full. How would you:
+Find which directory is taking the most space?
+Delete only old logs (more than 30 days) without touching recent ones?
+
+2) A service is not running after a server reboot.
+How do you configure it to start automatically at boot?
+
+3) Two developers need to share files in /var/dev_shared, but they keep facing "Permission denied".
+How do you set permissions and group ownership so both can read/write?
+How do you make sure future files inherit the same permissions?
+
+4) The security team suspects someone is brute-forcing SSH.
+Which log file would you check?
+How would you find the top 5 IP addresses with the most failed login attempts?
+
+5) A server is very slow.
+How do you find the top 5 processes consuming CPU and memory?
+How do you kill a process by name?
+
+6) Your app is supposed to listen on port 8080, but clients canâ€™t connect.
+How do you check if the port is actually listening?
+How do you see which process is using it?
+
+7)You can ping an IP address, but not the domain name.
+How would you confirm if itâ€™s a DNS issue?
+How would you temporarily use Googleâ€™s DNS without changing permanent configs?
+
+8)You cannot SSH into a remote server.
+How do you verify if the SSH service is running remotely?
+How do you check if the firewall is blocking it?
